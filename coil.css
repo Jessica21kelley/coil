@@ -9,9 +9,9 @@
 #coil h1,#coil h2,#coil h3,#coil p,#coil header,#coil nav,#coil label,#coil b,#coil small,#coil span,#coil a,#coil li,#coil ul,#coil ol{color:inherit;font-size:inherit;line-height:inherit;font-family:inherit;font-weight:inherit;background:none;border:0;padding:0;margin:0;text-align:inherit}
 #coil b{font-weight:600}#coil a{text-decoration:underline}
 #coil h1,#coil h2,#coil h3{font-weight:700}
-@media(max-width:760px){
-#coil{position:fixed;left:0;right:0;top:var(--coil-top,0px);height:var(--coil-h,100dvh);min-height:0;border-radius:0;z-index:2147483000;margin:0}
-}
+#coil.coil-full{position:fixed;left:0;right:0;top:var(--coil-top,0px);height:var(--coil-h,100dvh);min-height:0;border-radius:0;z-index:2147483000;margin:0}
+#coil #coil-side .backsite{display:block;font-size:13px;color:#a9bb97;padding:6px 12px 2px;text-decoration:underline}
+#coil #coil-side .backsite:hover{color:#FBF7F2}
 #coil{color-scheme:light;--bg:#FBF7F2;--panel:#FFFFFF;--side:#0A3323;--ink:#0A3323;--mute:#4D5C47;--line:#E6E0D6;--go:#0A3323;--goink:#FBF7F2;--sage:#839958;--danger:#B3261E;--accentink:#0A3323;--soft:#F3EEE6}
 #coil *{box-sizing:border-box;min-width:0}
 #coil{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
